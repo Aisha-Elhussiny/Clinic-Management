@@ -1,4 +1,4 @@
-﻿using ClinicManagementSystem.Entities;
+using ClinicManagementSystem.Entities;
 using Microsoft.EntityFrameworkCore;
 using System.Reflection;
 
@@ -25,6 +25,7 @@ namespace ClinicManagementSystem.Contexts
         #region DbSets
 
         public DbSet<Clinic> Clinics { get; set; }
+        public DbSet<Doctor> Doctors { get; set; }
         #endregion
 
 

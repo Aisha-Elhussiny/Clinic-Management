@@ -1,4 +1,5 @@
-﻿using AutoMapper;
+using ClinicManagementSystem.DTOs.DoctorDTOs;
+using AutoMapper;
 using ClinicManagementSystem.DTOs.ClinicDTOs;
 using ClinicManagementSystem.Entities;
 
@@ -10,6 +11,7 @@ namespace ClinicManagementSystem.Profiles
         public MappingProfile()
         {
             MapClinic();
+            MapDoctor();
         }
 
 
@@ -21,6 +23,13 @@ namespace ClinicManagementSystem.Profiles
             CreateMap<Clinic, ClinicDto>();
         }
 
-
+        private void MapDoctor()
+        {
+            CreateMap<CreateDoctorDto, Doctor>();
+            CreateMap<UpdateDoctorDto, Doctor>();
+            CreateMap<Doctor, DoctorDto>()
+                .ForMember(d => d.ClinicName, o => o.MapFrom(s => s.Clinic.Name))
+                .ForMember(d => d.Title, o => o.MapFrom(s => s.Title.ToString()));
+        }
     }
 }

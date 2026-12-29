@@ -1,0 +1,8 @@
+{
+  "solution": {
+    "path": "ClinicManagementSystemSolution.slnx",
+    "projects": [
+      "ClinicManagementSystem\\ClinicManagementSystem.csproj"
+    ]
+  }
+}

@@ -1,4 +1,3 @@
-
 using ClinicManagementSystem.Contexts;
 using ClinicManagementSystem.Extensions;
 using ClinicManagementSystem.Profiles;
@@ -46,6 +45,8 @@ namespace ClinicManagementSystem
             builder.Services.AddScoped(typeof(IGenericRepository<>), typeof(GenericRepository<>));
 
             builder.Services.AddScoped<IClinicService, ClinicService>();
+            builder.Services.AddScoped<IDoctorRepository, DoctorRepository>();
+            builder.Services.AddScoped<IDoctorService, DoctorService>();
 
 
 

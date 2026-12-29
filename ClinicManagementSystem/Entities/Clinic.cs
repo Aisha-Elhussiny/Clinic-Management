@@ -1,4 +1,4 @@
-﻿namespace ClinicManagementSystem.Entities
+namespace ClinicManagementSystem.Entities
 {
     public class Clinic:BaseEntity
     {
@@ -9,6 +9,6 @@
         public string Location { get; set; } = default!;
 
         public bool IsActive { get; set; }
-
+        public ICollection<Doctor> Doctors { get; set; } = new List<Doctor>();
     }
 }
